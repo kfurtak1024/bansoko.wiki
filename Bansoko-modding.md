@@ -25,7 +25,28 @@ Introduction
 
 Running a modification
 ======================
----UNDER CONSTRUCTION---
+Bansoko modifications come as bundles containing two files:
+```
+[mod_name].pyxres
+[mod_name].meta
+```
+They need to be extracted to ```gamedata``` subdirectory of Bansoko installation.
+For example:
+
+```
+bansoko
+├── gamedata
+│   ├── main.pyxres
+│   ├── main.meta
+│   ├── [mod_name].pyxres
+│   └── [mod_name].meta
+└── bansoko.exe
+```
+
+Now, to play the mod simply start Bansoko with following command line argument:
+```shell
+bansoko --bundle [mod_name]
+```
 
 Creating a modification
 =======================
