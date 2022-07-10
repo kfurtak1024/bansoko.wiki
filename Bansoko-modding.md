@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://github.com/kfurtak1024/bansoko/raw/master/docs/logo.png">
+  <img src="https://github.com/kfurtak1024/bansoko/raw/master/docs/images/logo.png">
 </h1>
 
 Table of contents
