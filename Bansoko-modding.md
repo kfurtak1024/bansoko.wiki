@@ -19,11 +19,12 @@ Table of contents
       * [Screens](#screens)
       * [Tilemap generators](#tilemap-generators)
 
-Introduction
+Introduction 📖
 ============
----UNDER CONSTRUCTION---
 
-Running a modification
+``UNDER CONSTRUCTION`` 🚧 
+
+Running a modification ⚙️
 ======================
 Bansoko modifications come as bundles containing two files:
 ```
@@ -48,42 +49,42 @@ Now, to play the mod simply start Bansoko with following command line argument:
 bansoko --bundle [mod_name]
 ```
 
-Creating a modification
+Creating a modification 🏭
 =======================
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 Setting up environment
 ----------------------
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 Bundle build pipeline
 ---------------------
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 Types of resources
 ------------------
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Levels
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Level themes
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Sprites
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Sprite packs
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Frame tilesets
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Gui constants
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Screens
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
 
 ### Tilemap generators
----UNDER CONSTRUCTION---
+``UNDER CONSTRUCTION`` 🚧 
